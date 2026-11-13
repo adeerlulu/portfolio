@@ -10,7 +10,7 @@ function initPortfolio() {
 
     if (grid && data && data.length > 0) {
         grid.innerHTML = data.map(work => `
-            <a href="works.html?id=${work.id}" class="work-item">
+            <a href="works.html?id=${work.id}" class="work-item" data-category="${work.category}">
                 <div class="img-container">
                     <img src="${work.image}" alt="${work.title}" onerror="this.src='https://via.placeholder.com/600x400?text=Image+Missing'">
                 </div>
@@ -20,7 +20,39 @@ function initPortfolio() {
                 </div>
             </a>
         `).join('');
+        
         initWorkItemHovers();
+        initFilters(); // 🚨 啟動篩選功能
+    }
+
+    // 2. 新增篩選功能邏輯
+    function initFilters() {
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const workItems = document.querySelectorAll('.work-item');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // 移除所有按鈕的 active 狀態，並為點擊的按鈕加上
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                // 取得使用者選了什麼分類
+                const filterValue = btn.getAttribute('data-filter');
+
+                // 判斷每一個作品是否該顯示
+                workItems.forEach(item => {
+                    const itemCategory = item.getAttribute('data-category');
+                    
+                    if (filterValue === 'all' || filterValue === itemCategory) {
+                        item.style.display = 'flex'; // 顯示
+                        // 可以加上一個簡單的漸顯動畫效果
+                        item.style.animation = 'fadeInUp 0.6s ease forwards';
+                    } else {
+                        item.style.display = 'none'; // 隱藏
+                    }
+                });
+            });
+        });
     }
 
     let ticking = false;
