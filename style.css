@@ -37,6 +37,62 @@ h1, .banner h1, #proj-title { font-family: 'Cormorant Garamond', serif !importan
 .work-info h3 { font-family: "Lora", serif !important; font-size: 16px; font-weight: 500; margin-bottom: 5px; letter-spacing: 0.5px; }
 .work-info p { font-size: 11px; color: #b0b0b0; text-transform: uppercase; letter-spacing: 1px; }
 
+/* --- 分類篩選按鈕區塊 --- */
+.filter-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 50px;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    background: transparent;
+    border: none;
+    font-family: "Lora", "Noto Sans TC", serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #b0b0b0;
+    cursor: pointer;
+    padding: 5px 0;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+    position: relative;
+}
+
+/* 按鈕底線動畫 */
+.filter-btn::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 50%;
+    width: 0;
+    height: 1px;
+    background: #1a1a1a;
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+.filter-btn:hover, 
+.filter-btn.active {
+    color: #1a1a1a;
+}
+
+.filter-btn:hover::after, 
+.filter-btn.active::after {
+    width: 100%;
+}
+
+@media (max-width: 768px) {
+    .filter-container {
+        gap: 15px;
+        margin-bottom: 30px;
+    }
+    .filter-btn {
+        font-size: 10px;
+    }
+}
+
 /* 捲動浮現設定 */
 .reveal-section { opacity: 0; transform: translateY(40px); transition: opacity 1.2s ease, transform 1.2s cubic-bezier(0.2, 1, 0.3, 1); }
 .reveal-section.active { opacity: 1; transform: translateY(0); }
