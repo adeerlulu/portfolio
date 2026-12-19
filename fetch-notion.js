@@ -94,7 +94,9 @@ async function fetchNotionData() {
             const detailsRaw = getText(props.Details);
             details = detailsRaw ? detailsRaw.split(',').map(s => s.trim()).filter(Boolean) : [];
         }
-
+if (image && !details.includes(image)) {
+            details.unshift(image);
+        }
         projects.push({
             id,
             title: getTitle(props.Title),
