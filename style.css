@@ -38,6 +38,8 @@ h1, .banner h1, #proj-title { font-family: 'Cormorant Garamond', serif !importan
 .work-item:hover .img-container img { transform: scale(1.08); }
 .work-info h3 { font-family: "Lora", serif !important; font-size: 16px; font-weight: 500; margin-bottom: 5px; letter-spacing: 0.5px; }
 .work-info p { font-size: 11px; color: #b0b0b0; text-transform: uppercase; letter-spacing: 1px; }
+.work-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.work-tag { font-family: "Lora", "Noto Sans TC", sans-serif; font-size: 10px; color: #777; border: 1px solid #e0e0e0; background: rgba(255, 255, 255, 0.7); padding: 2px 8px; border-radius: 20px; letter-spacing: 0.5px; line-height: 1.4; }
 
 .reveal-section { opacity: 0; transform: translateY(40px); transition: opacity 1.2s ease, transform 1.2s cubic-bezier(0.2, 1, 0.3, 1); }
 .reveal-section.active { opacity: 1; transform: translateY(0); }
