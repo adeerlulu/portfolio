@@ -20,35 +20,32 @@ function initPortfolio() {
                 </div>
             </a>
         `).join('');
-        
+
         initWorkItemHovers();
-        initFilters(); // 🚨 啟動篩選功能
+        initFilters();
     }
 
-    // 2. 新增篩選功能邏輯
     function initFilters() {
         const filterBtns = document.querySelectorAll('.filter-btn');
         const workItems = document.querySelectorAll('.work-item');
 
         filterBtns.forEach(btn => {
             btn.addEventListener('click', () => {
-                // 移除所有按鈕的 active 狀態，並為點擊的按鈕加上
                 filterBtns.forEach(b => b.classList.remove('active'));
                 btn.classList.add('active');
 
-                // 取得使用者選了什麼分類
                 const filterValue = btn.getAttribute('data-filter');
 
-                // 判斷每一個作品是否該顯示
                 workItems.forEach(item => {
                     const itemCategory = item.getAttribute('data-category');
-                    
+
                     if (filterValue === 'all' || filterValue === itemCategory) {
-                        item.style.display = 'flex'; // 顯示
-                        // 可以加上一個簡單的漸顯動畫效果
+                        item.style.display = 'flex';
+                        item.style.animation = 'none';
+                        item.offsetHeight;
                         item.style.animation = 'fadeInUp 0.6s ease forwards';
                     } else {
-                        item.style.display = 'none'; // 隱藏
+                        item.style.display = 'none';
                     }
                 });
             });
@@ -113,9 +110,7 @@ function initPortfolio() {
         });
     }
 }
-document.addEventListener('DOMContentLoaded', initPortfolio);
 
-// 數字跑動動畫函式
 function initCounter() {
     const counter = document.querySelector('.stat-number');
     if (!counter) return;
@@ -124,11 +119,11 @@ function initCounter() {
         entries.forEach(entry => {
             if (entry.isIntersecting) {
                 const target = +counter.getAttribute('data-target');
-                animateValue(counter, 0, target, 1500); // 1500ms = 1.5秒跑完
-                observer.unobserve(entry.target); // 只跑一次
+                animateValue(counter, 0, target, 1500);
+                observer.unobserve(entry.target);
             }
         });
-    }, { threshold: 1.0 });
+    }, { threshold: 0.5 });
 
     observer.observe(counter);
 }
@@ -146,8 +141,7 @@ function animateValue(obj, start, end, duration) {
     window.requestAnimationFrame(step);
 }
 
-// 記得在 DOM 加載完後執行
 document.addEventListener('DOMContentLoaded', () => {
-    // ... 你原本的 initPortfolio();
-    initCounter(); 
+    initPortfolio();
+    initCounter();
 });
