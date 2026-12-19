@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Project Detail | +1 Design</title>
+    <title>Project Detail | +1 Portfolio</title>
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -52,7 +52,7 @@
 <body oncontextmenu="return false;">
   <nav id="main-nav" class="scrolled">
     <div class="logo">
-        <a href="index.html" style="text-decoration:none; color:#1a1a1a;">+1 DESIGN</a>
+        <a href="index.html" style="text-decoration:none; color:#1a1a1a;">+1 Portfolio</a>
     </div>
     <div class="nav-links">
         <a href="index.html#works">Back to Works</a>
@@ -82,7 +82,7 @@
         </div>
     </div>
     <footer class="footer-bottom">
-        &copy; 2024 +1 DESIGN. All Rights Reserved.
+        &copy; 2024 +1 Portfolio. All Rights Reserved.
     </footer>
     <script src="data.js"></script>
     <script>
@@ -94,7 +94,7 @@
             if (allData) {
                 const project = allData.find(p => p.id === projectID);
                 if (project) {
-                    document.title = `${project.title} | +1 Design`;
+                    document.title = `${project.title} | +1 Portfolio`;
                     document.getElementById('proj-title').innerText = project.title;
                     document.getElementById('proj-category').innerText = project.category;
                     document.getElementById('proj-desc').innerText = project.description;
