@@ -10,6 +10,7 @@ window.projectData = [
         ],
         "description": "延續封面水彩概念..",
         "details": [
+            "images/notion/p01-cover.jpg",
             "images/notion/p01-d-1.jpg"
         ],
         "link": "works.html?id=p01"
