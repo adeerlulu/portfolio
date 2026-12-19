@@ -17,10 +17,15 @@ function initPortfolio() {
                 <div class="work-info">
                     <h3>${work.title}</h3>
                     <p>${work.category}</p>
+                    ${work.tags && work.tags.length > 0 ? `
+                        <div class="work-tags">
+                            ${work.tags.map(tag => `<span class="work-tag">${tag}</span>`).join('')}
+                        </div>
+                    ` : ''}
                 </div>
             </a>
         `).join('');
-
+        
         initWorkItemHovers();
         initFilters();
     }
