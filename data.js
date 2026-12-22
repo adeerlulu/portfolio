@@ -226,16 +226,20 @@ window.projectData = [
     },
     {
         "id": "uniform-product-catalog",
-        "title": "制服品牌｜商品型錄編排設計",
+        "title": "制服訂製品牌｜折頁DM設計",
         "category": "刊物編排",
-        "image": "",
+        "image": "images/notion/uniform-product-catalog-cover.jpg",
         "tags": [
             "商業型錄",
             "內頁編排",
             "版型設計"
         ],
-        "description": "",
-        "details": [],
+        "description": "以水彩歐風場景定調，營造西式學院氛圍，內頁運用色塊配置凸顯服裝細節與質感，讓整體視覺既具訂製品牌的精緻度，又貼合學童的活潑印象。",
+        "details": [
+            "images/notion/uniform-product-catalog-cover.jpg",
+            "images/notion/uniform-product-catalog-d-1.jpg",
+            "images/notion/uniform-product-catalog-d-2.jpg"
+        ],
         "link": "works.html?id=uniform-product-catalog"
     },
     {
