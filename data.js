@@ -37,52 +37,71 @@ window.projectData = [
         "id": "tech-esg-report",
         "title": "科技業｜ESG 永續報告書內頁編排設計",
         "category": "刊物編排",
-        "image": "",
+        "image": "images/notion/tech-esg-report-cover.jpg",
         "tags": [
             "ESG永續報告書",
             "內頁編排"
         ],
-        "description": "",
-        "details": [],
+        "description": "面對大量文案資訊，以「降低閱讀負擔」為核心來做編排。和諧的多彩配色，搭配乾淨俐落的資訊圖表，讓專業嚴謹的文稿呈現出清爽、有條理的閱讀質感。",
+        "details": [
+            "images/notion/tech-esg-report-cover.jpg",
+            "images/notion/tech-esg-report-d-1.jpg",
+            "images/notion/tech-esg-report-d-2.jpg",
+            "images/notion/tech-esg-report-d-3.jpg"
+        ],
         "link": "works.html?id=tech-esg-report"
     },
     {
         "id": "finance-recruitment-poster",
-        "title": "金融控股集團｜企業人才招募海報設計",
+        "title": "金融控股集團｜徵才文宣",
         "category": "活動視覺",
-        "image": "",
+        "image": "images/notion/finance-recruitment-poster-cover.jpg",
         "tags": [
             "海報設計"
         ],
-        "description": "",
-        "details": [],
+        "description": "以企業鮮明的品牌標準色為基底，打造具活力招募文宣，畫面融入數位科技與未來感元素，呼應資安職缺的專業面向。",
+        "details": [
+            "images/notion/finance-recruitment-poster-cover.jpg",
+            "images/notion/finance-recruitment-poster-d-1.jpg"
+        ],
         "link": "works.html?id=finance-recruitment-poster"
     },
     {
         "id": "crystal-jewelry-ig",
-        "title": "水晶飾品品牌｜IG 社群行銷圖文設計",
+        "title": "水晶品牌｜IG 社群行銷圖文設計",
         "category": "數位行銷",
-        "image": "",
+        "image": "images/notion/crystal-jewelry-ig-cover.jpg",
         "tags": [
             "社群行銷圖文",
             "電商視覺"
         ],
-        "description": "",
-        "details": [],
+        "description": "針對帶有活潑氣息的水晶選物品牌，透過色調與構圖巧思，將季節氛圍自然融入每篇 IG 圖文設計。",
+        "details": [
+            "images/notion/crystal-jewelry-ig-cover.jpg",
+            "images/notion/crystal-jewelry-ig-d-1.jpg",
+            "images/notion/crystal-jewelry-ig-d-2.jpg",
+            "images/notion/crystal-jewelry-ig-d-3.jpg",
+            "images/notion/crystal-jewelry-ig-d-4.jpg"
+        ],
         "link": "works.html?id=crystal-jewelry-ig"
     },
     {
         "id": "tourism-guidebook-layout",
-        "title": "地方觀光旅遊｜景點導覽手冊編排設計",
+        "title": "觀光旅遊手冊｜手冊編排",
         "category": "刊物編排",
-        "image": "",
+        "image": "images/notion/tourism-guidebook-layout-cover.jpg",
         "tags": [
             "折頁手冊",
             "內頁編排",
             "版型設計"
         ],
-        "description": "",
-        "details": [],
+        "description": "以鮮明色塊建立系列識別變化，提升翻閱樂趣與行程探索體驗。",
+        "details": [
+            "images/notion/tourism-guidebook-layout-cover.jpg",
+            "images/notion/tourism-guidebook-layout-d-1.jpg",
+            "images/notion/tourism-guidebook-layout-d-2.jpg",
+            "images/notion/tourism-guidebook-layout-d-3.jpg"
+        ],
         "link": "works.html?id=tourism-guidebook-layout"
     },
     {
