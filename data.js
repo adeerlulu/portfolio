@@ -122,69 +122,106 @@ window.projectData = [
     },
     {
         "id": "food-industry-esg-report",
-        "title": "食品製造企業｜ESG 永續報告書版型視覺設計",
+        "title": "食品製造業｜ESG 永續報告書版型設計",
         "category": "刊物編排",
-        "image": "",
+        "image": "images/notion/food-industry-esg-report-cover.jpg",
         "tags": [
             "ESG永續報告書",
             "版型設計"
         ],
-        "description": "",
-        "details": [],
+        "description": "延續封面農業主題，以和諧的大地色系貫穿內頁排版與圖表視覺化，提升企業永續形象。",
+        "details": [
+            "images/notion/food-industry-esg-report-cover.jpg",
+            "images/notion/food-industry-esg-report-d-1.jpg",
+            "images/notion/food-industry-esg-report-d-2.jpg"
+        ],
         "link": "works.html?id=food-industry-esg-report"
     },
     {
         "id": "biotech-oncology-catalog",
-        "title": "生技新藥研發企業｜腫瘤醫療專業型錄設計",
+        "title": "醫療生技產業｜藥品介紹手冊",
         "category": "刊物編排",
-        "image": "",
+        "image": "images/notion/biotech-oncology-catalog-cover.jpg",
         "tags": [
             "商業型錄",
             "內頁編排",
             "版型設計"
         ],
-        "description": "",
-        "details": [],
+        "description": "讓專業生技資訊更易於理解，手冊封面以肺部造型為視覺重心，直覺點出新藥的應用領域與核心價值。",
+        "details": [
+            "images/notion/biotech-oncology-catalog-cover.jpg",
+            "images/notion/biotech-oncology-catalog-d-1.jpg",
+            "images/notion/biotech-oncology-catalog-d-2.jpg"
+        ],
         "link": "works.html?id=biotech-oncology-catalog"
     },
     {
-        "id": "retail-esg-report",
-        "title": "電商零售集團｜ESG 永續報告書內頁編排設計",
+        "id": "medical-biotech-brochure",
+        "title": "醫療生技產業｜寵物腫瘤醫療手冊",
         "category": "刊物編排",
-        "image": "",
+        "image": "images/notion/medical-biotech-brochure-cover.jpg",
         "tags": [
-            "ESG永續報告書",
+            "折頁手冊",
             "內頁編排",
             "版型設計"
         ],
-        "description": "",
-        "details": [],
+        "description": "封面以明亮、充滿希望的治癒感定調，降低對腫瘤新藥議題的距離感；內頁圖文編排與資訊設計則回歸企業標準色系，強化品牌的穩重感與醫療專業信賴度。",
+        "details": [
+            "images/notion/medical-biotech-brochure-cover.jpg",
+            "images/notion/medical-biotech-brochure-d-1.jpg",
+            "images/notion/medical-biotech-brochure-d-2.jpg"
+        ],
+        "link": "works.html?id=medical-biotech-brochure"
+    },
+    {
+        "id": "retail-esg-report",
+        "title": "電商零售業｜ESG 永續報告書內頁編排設計",
+        "category": "刊物編排",
+        "image": "images/notion/retail-esg-report-cover.jpg",
+        "tags": [
+            "ESG永續報告書",
+            "內頁編排"
+        ],
+        "description": "在活潑親民的視覺基調下，梳理數據圖表與資訊層級，打造易讀性與品牌溫度的永續閱讀體驗。",
+        "details": [
+            "images/notion/retail-esg-report-cover.jpg",
+            "images/notion/retail-esg-report-d-1.jpg",
+            "images/notion/retail-esg-report-d-2.jpg"
+        ],
         "link": "works.html?id=retail-esg-report"
     },
     {
         "id": "materials-esg-report",
         "title": "材料企業｜ESG 永續報告書內頁編排設計",
         "category": "刊物編排",
-        "image": "",
+        "image": "images/notion/materials-esg-report-cover.jpg",
         "tags": [
             "ESG永續報告書",
             "內頁編排",
             "版型設計"
         ],
-        "description": "",
-        "details": [],
+        "description": "承襲企業系列本一致視覺識別的基礎上，此本處理重點在於將較高密度的數據資料，轉化為流暢易讀的畫面，提升閱讀輕盈度。",
+        "details": [
+            "images/notion/materials-esg-report-cover.jpg",
+            "images/notion/materials-esg-report-d-1.jpg",
+            "images/notion/materials-esg-report-d-2.jpg"
+        ],
         "link": "works.html?id=materials-esg-report"
     },
     {
         "id": "beauty-ecommerce-edm",
         "title": "美妝保養品牌｜電商行銷 EDM 視覺設計",
         "category": "數位行銷",
-        "image": "",
+        "image": "images/notion/beauty-ecommerce-edm-cover.jpg",
         "tags": [
             "電商視覺"
         ],
-        "description": "",
-        "details": [],
+        "description": "以柔美粉色調展現細膩的女性品牌魅力，將大量文字檔轉化為結構清晰、好閱讀的商品圖文。",
+        "details": [
+            "images/notion/beauty-ecommerce-edm-cover.jpg",
+            "images/notion/beauty-ecommerce-edm-d-1.jpg",
+            "images/notion/beauty-ecommerce-edm-d-2.jpg"
+        ],
         "link": "works.html?id=beauty-ecommerce-edm"
     },
     {
@@ -252,20 +289,6 @@ window.projectData = [
         "description": "",
         "details": [],
         "link": "works.html?id=ecommerce-promo-banner"
-    },
-    {
-        "id": "medical-biotech-brochure",
-        "title": "醫療生技機構｜宣傳文宣與折頁設計",
-        "category": "活動視覺",
-        "image": "",
-        "tags": [
-            "折頁手冊",
-            "內頁編排",
-            "版型設計"
-        ],
-        "description": "",
-        "details": [],
-        "link": "works.html?id=medical-biotech-brochure"
     },
     {
         "id": "ramen-brand-website",
