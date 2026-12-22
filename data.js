@@ -1,42 +1,118 @@
 window.projectData = [
     {
-        "id": "b2b-brand-catalog",
-        "title": "B2B 商業企業｜品牌形象型錄編排設計",
+        "id": "skincare-promo-edm",
+        "title": "保養品電商｜ EDM 視覺設計",
+        "category": "數位行銷",
+        "image": "images/notion/skincare-promo-edm-cover.jpg",
+        "tags": [
+            "電商視覺"
+        ],
+        "description": "以「天然、無負擔」為設計原點，透過極簡留白與溫柔色調，將品牌理念的純淨感自然延續至各產品頁與 EDM 視覺設計中。",
+        "details": [
+            "images/notion/skincare-promo-edm-cover.jpg",
+            "images/notion/skincare-promo-edm-d-1.jpg",
+            "images/notion/skincare-promo-edm-d-2.jpg"
+        ],
+        "link": "works.html?id=skincare-promo-edm"
+    },
+    {
+        "id": "concert-event-kv",
+        "title": "藝文音樂會｜活動主視覺 KV 與海報設計",
+        "category": "活動視覺",
+        "image": "images/notion/concert-event-kv-cover.jpg",
+        "tags": [
+            "活動主視覺KV",
+            "海報設計"
+        ],
+        "description": "呼應「Born a Prodigy, Reborn in Fire」主題，以穿透黑暗的熾烈火焰定調視覺。運用明暗對比，將無形的樂音轉化為具張力的視覺動態，凝結出聲音綻放瞬間的璀璨能量。",
+        "details": [
+            "images/notion/concert-event-kv-cover.jpg",
+            "images/notion/concert-event-kv-d-1.jpg",
+            "images/notion/concert-event-kv-d-2.jpg",
+            "images/notion/concert-event-kv-d-3.jpg"
+        ],
+        "link": "works.html?id=concert-event-kv"
+    },
+    {
+        "id": "tech-esg-report",
+        "title": "科技業｜ESG 永續報告書內頁編排設計",
         "category": "刊物編排",
         "image": "",
         "tags": [
-            "商業型錄",
+            "ESG永續報告書",
+            "內頁編排"
+        ],
+        "description": "",
+        "details": [],
+        "link": "works.html?id=tech-esg-report"
+    },
+    {
+        "id": "finance-recruitment-poster",
+        "title": "金融控股集團｜企業人才招募海報設計",
+        "category": "活動視覺",
+        "image": "",
+        "tags": [
+            "海報設計"
+        ],
+        "description": "",
+        "details": [],
+        "link": "works.html?id=finance-recruitment-poster"
+    },
+    {
+        "id": "crystal-jewelry-ig",
+        "title": "水晶飾品品牌｜IG 社群行銷圖文設計",
+        "category": "數位行銷",
+        "image": "",
+        "tags": [
+            "社群行銷圖文",
+            "電商視覺"
+        ],
+        "description": "",
+        "details": [],
+        "link": "works.html?id=crystal-jewelry-ig"
+    },
+    {
+        "id": "tourism-guidebook-layout",
+        "title": "地方觀光旅遊｜景點導覽手冊編排設計",
+        "category": "刊物編排",
+        "image": "",
+        "tags": [
+            "折頁手冊",
             "內頁編排",
             "版型設計"
         ],
         "description": "",
         "details": [],
-        "link": "works.html?id=b2b-brand-catalog"
+        "link": "works.html?id=tourism-guidebook-layout"
     },
     {
-        "id": "badminton-event-poster",
-        "title": "企業運動賽事｜羽球賽宣傳海報視覺設計",
-        "category": "活動視覺",
-        "image": "",
-        "tags": [
-            "活動主視覺KV",
-            "海報設計"
-        ],
-        "description": "",
-        "details": [],
-        "link": "works.html?id=badminton-event-poster"
-    },
-    {
-        "id": "beauty-ecommerce-edm",
-        "title": "美妝保養品牌｜電商行銷 EDM 視覺設計",
+        "id": "ramen-social-media",
+        "title": "日式拉麵餐飲品牌｜社群行銷圖文設計",
         "category": "數位行銷",
-        "image": "",
+        "image": "images/notion/ramen-social-media-cover.jpg",
         "tags": [
+            "社群行銷圖文",
             "電商視覺"
         ],
         "description": "",
+        "details": [
+            "images/notion/ramen-social-media-cover.jpg",
+            "images/notion/ramen-social-media-d-1.jpg"
+        ],
+        "link": "works.html?id=ramen-social-media"
+    },
+    {
+        "id": "food-industry-esg-report",
+        "title": "食品製造企業｜ESG 永續報告書版型視覺設計",
+        "category": "刊物編排",
+        "image": "",
+        "tags": [
+            "ESG永續報告書",
+            "版型設計"
+        ],
+        "description": "",
         "details": [],
-        "link": "works.html?id=beauty-ecommerce-edm"
+        "link": "works.html?id=food-industry-esg-report"
     },
     {
         "id": "biotech-oncology-catalog",
@@ -53,16 +129,71 @@ window.projectData = [
         "link": "works.html?id=biotech-oncology-catalog"
     },
     {
-        "id": "charity-campaign-poster",
-        "title": "公益宣導活動｜主題海報視覺設計",
+        "id": "retail-esg-report",
+        "title": "電商零售集團｜ESG 永續報告書內頁編排設計",
+        "category": "刊物編排",
+        "image": "",
+        "tags": [
+            "ESG永續報告書",
+            "內頁編排",
+            "版型設計"
+        ],
+        "description": "",
+        "details": [],
+        "link": "works.html?id=retail-esg-report"
+    },
+    {
+        "id": "materials-esg-report",
+        "title": "材料企業｜ESG 永續報告書內頁編排設計",
+        "category": "刊物編排",
+        "image": "",
+        "tags": [
+            "ESG永續報告書",
+            "內頁編排",
+            "版型設計"
+        ],
+        "description": "",
+        "details": [],
+        "link": "works.html?id=materials-esg-report"
+    },
+    {
+        "id": "beauty-ecommerce-edm",
+        "title": "美妝保養品牌｜電商行銷 EDM 視覺設計",
+        "category": "數位行銷",
+        "image": "",
+        "tags": [
+            "電商視覺"
+        ],
+        "description": "",
+        "details": [],
+        "link": "works.html?id=beauty-ecommerce-edm"
+    },
+    {
+        "id": "uniform-product-catalog",
+        "title": "制服品牌｜商品型錄編排設計",
+        "category": "刊物編排",
+        "image": "",
+        "tags": [
+            "商業型錄",
+            "內頁編排",
+            "版型設計"
+        ],
+        "description": "",
+        "details": [],
+        "link": "works.html?id=uniform-product-catalog"
+    },
+    {
+        "id": "coffee-roasting-event-kv",
+        "title": "全國性咖啡烘焙賽事｜活動主視覺 KV 與延伸物設計",
         "category": "活動視覺",
         "image": "",
         "tags": [
+            "活動主視覺KV",
             "海報設計"
         ],
         "description": "",
         "details": [],
-        "link": "works.html?id=charity-campaign-poster"
+        "link": "works.html?id=coffee-roasting-event-kv"
     },
     {
         "id": "coffee-music-festival-kv",
@@ -91,34 +222,8 @@ window.projectData = [
         "link": "works.html?id=coffee-roasting-competition-kv"
     },
     {
-        "id": "coffee-roasting-event-kv",
-        "title": "全國性咖啡烘焙賽事｜活動主視覺 KV 與延伸物設計",
-        "category": "活動視覺",
-        "image": "",
-        "tags": [
-            "活動主視覺KV",
-            "海報設計"
-        ],
-        "description": "",
-        "details": [],
-        "link": "works.html?id=coffee-roasting-event-kv"
-    },
-    {
-        "id": "concert-event-kv",
-        "title": "藝文音樂會｜活動主視覺 KV 與海報設計",
-        "category": "活動視覺",
-        "image": "images/notion/concert-event-kv-cover.jpg",
-        "tags": [],
-        "description": "",
-        "details": [
-            "images/notion/concert-event-kv-cover.jpg",
-            "images/notion/concert-event-kv-d-1.jpg"
-        ],
-        "link": "works.html?id=concert-event-kv"
-    },
-    {
-        "id": "crystal-jewelry-ig",
-        "title": "水晶飾品品牌｜IG 社群行銷圖文設計",
+        "id": "ecommerce-promo-banner",
+        "title": "電商促銷檔期｜廣告 Banner 視覺設計",
         "category": "數位行銷",
         "image": "",
         "tags": [
@@ -127,7 +232,72 @@ window.projectData = [
         ],
         "description": "",
         "details": [],
-        "link": "works.html?id=crystal-jewelry-ig"
+        "link": "works.html?id=ecommerce-promo-banner"
+    },
+    {
+        "id": "medical-biotech-brochure",
+        "title": "醫療生技機構｜宣傳文宣與折頁設計",
+        "category": "活動視覺",
+        "image": "",
+        "tags": [
+            "折頁手冊",
+            "內頁編排",
+            "版型設計"
+        ],
+        "description": "",
+        "details": [],
+        "link": "works.html?id=medical-biotech-brochure"
+    },
+    {
+        "id": "ramen-brand-website",
+        "title": "日式拉麵餐飲品牌｜品牌形象網站視覺設計",
+        "category": "數位行銷",
+        "image": "",
+        "tags": [
+            "網頁形象規劃"
+        ],
+        "description": "",
+        "details": [],
+        "link": "works.html?id=ramen-brand-website"
+    },
+    {
+        "id": "b2b-brand-catalog",
+        "title": "B2B 商業企業｜品牌形象型錄編排設計",
+        "category": "刊物編排",
+        "image": "",
+        "tags": [
+            "商業型錄",
+            "內頁編排",
+            "版型設計"
+        ],
+        "description": "",
+        "details": [],
+        "link": "works.html?id=b2b-brand-catalog"
+    },
+    {
+        "id": "badminton-event-poster",
+        "title": "企業運動賽事｜羽球賽宣傳海報視覺設計",
+        "category": "活動視覺",
+        "image": "",
+        "tags": [
+            "活動主視覺KV",
+            "海報設計"
+        ],
+        "description": "",
+        "details": [],
+        "link": "works.html?id=badminton-event-poster"
+    },
+    {
+        "id": "charity-campaign-poster",
+        "title": "公益宣導活動｜主題海報視覺設計",
+        "category": "活動視覺",
+        "image": "",
+        "tags": [
+            "海報設計"
+        ],
+        "description": "",
+        "details": [],
+        "link": "works.html?id=charity-campaign-poster"
     },
     {
         "id": "culture-ip-easycard-kv",
@@ -143,19 +313,6 @@ window.projectData = [
         "link": "works.html?id=culture-ip-easycard-kv"
     },
     {
-        "id": "ecommerce-promo-banner",
-        "title": "電商促銷檔期｜廣告 Banner 視覺設計",
-        "category": "數位行銷",
-        "image": "",
-        "tags": [
-            "社群行銷圖文",
-            "電商視覺"
-        ],
-        "description": "",
-        "details": [],
-        "link": "works.html?id=ecommerce-promo-banner"
-    },
-    {
         "id": "engineering-manual-layout",
         "title": "專業技術與工程領域｜工具書與手冊編排設計",
         "category": "刊物編排",
@@ -168,31 +325,6 @@ window.projectData = [
         "description": "",
         "details": [],
         "link": "works.html?id=engineering-manual-layout"
-    },
-    {
-        "id": "finance-recruitment-poster",
-        "title": "金融控股集團｜企業人才招募海報設計",
-        "category": "活動視覺",
-        "image": "",
-        "tags": [
-            "海報設計"
-        ],
-        "description": "",
-        "details": [],
-        "link": "works.html?id=finance-recruitment-poster"
-    },
-    {
-        "id": "food-industry-esg-report",
-        "title": "食品製造企業｜ESG 永續報告書版型視覺設計",
-        "category": "刊物編排",
-        "image": "",
-        "tags": [
-            "ESG永續報告書",
-            "版型設計"
-        ],
-        "description": "",
-        "details": [],
-        "link": "works.html?id=food-industry-esg-report"
     },
     {
         "id": "fresh-food-social-media",
@@ -273,34 +405,6 @@ window.projectData = [
         "link": "works.html?id=manufacturing-exhibition-02"
     },
     {
-        "id": "materials-esg-report",
-        "title": "材料企業｜ESG 永續報告書內頁編排設計",
-        "category": "刊物編排",
-        "image": "",
-        "tags": [
-            "ESG永續報告書",
-            "內頁編排",
-            "版型設計"
-        ],
-        "description": "",
-        "details": [],
-        "link": "works.html?id=materials-esg-report"
-    },
-    {
-        "id": "medical-biotech-brochure",
-        "title": "醫療生技機構｜宣傳文宣與折頁設計",
-        "category": "活動視覺",
-        "image": "",
-        "tags": [
-            "折頁手冊",
-            "內頁編排",
-            "版型設計"
-        ],
-        "description": "",
-        "details": [],
-        "link": "works.html?id=medical-biotech-brochure"
-    },
-    {
         "id": "pawnshop-social-media",
         "title": "金融典當服務｜社群行銷圖文設計",
         "category": "數位行銷",
@@ -325,48 +429,6 @@ window.projectData = [
         "link": "works.html?id=prevention-seminar-poster"
     },
     {
-        "id": "ramen-brand-website",
-        "title": "日式拉麵餐飲品牌｜品牌形象網站視覺設計",
-        "category": "數位行銷",
-        "image": "",
-        "tags": [
-            "網頁形象規劃"
-        ],
-        "description": "",
-        "details": [],
-        "link": "works.html?id=ramen-brand-website"
-    },
-    {
-        "id": "ramen-social-media",
-        "title": "日式拉麵餐飲品牌｜社群行銷圖文設計",
-        "category": "數位行銷",
-        "image": "images/notion/ramen-social-media-cover.jpg",
-        "tags": [
-            "社群行銷圖文",
-            "電商視覺"
-        ],
-        "description": "",
-        "details": [
-            "images/notion/ramen-social-media-cover.jpg",
-            "images/notion/ramen-social-media-d-1.jpg"
-        ],
-        "link": "works.html?id=ramen-social-media"
-    },
-    {
-        "id": "retail-esg-report",
-        "title": "電商零售集團｜ESG 永續報告書內頁編排設計",
-        "category": "刊物編排",
-        "image": "",
-        "tags": [
-            "ESG永續報告書",
-            "內頁編排",
-            "版型設計"
-        ],
-        "description": "",
-        "details": [],
-        "link": "works.html?id=retail-esg-report"
-    },
-    {
         "id": "semiconductor-esg-report",
         "title": "半導體企業｜ESG 永續報告書內頁編排設計",
         "category": "刊物編排",
@@ -384,32 +446,6 @@ window.projectData = [
         "link": "works.html?id=semiconductor-esg-report"
     },
     {
-        "id": "skincare-promo-edm",
-        "title": "保養品電商｜促銷行銷 EDM 視覺設計",
-        "category": "數位行銷",
-        "image": "",
-        "tags": [
-            "電商視覺"
-        ],
-        "description": "",
-        "details": [],
-        "link": "works.html?id=skincare-promo-edm"
-    },
-    {
-        "id": "tech-esg-report",
-        "title": "科技業｜ESG 永續報告書內頁編排設計",
-        "category": "刊物編排",
-        "image": "",
-        "tags": [
-            "ESG永續報告書",
-            "內頁編排",
-            "版型設計"
-        ],
-        "description": "",
-        "details": [],
-        "link": "works.html?id=tech-esg-report"
-    },
-    {
         "id": "telecom-corporate-website",
         "title": "電信與媒體科技集團｜企業官網網頁版型設計",
         "category": "數位行銷",
@@ -420,20 +456,6 @@ window.projectData = [
         "description": "",
         "details": [],
         "link": "works.html?id=telecom-corporate-website"
-    },
-    {
-        "id": "tourism-guidebook-layout",
-        "title": "地方觀光旅遊｜景點導覽手冊編排設計",
-        "category": "刊物編排",
-        "image": "",
-        "tags": [
-            "折頁手冊",
-            "內頁編排",
-            "版型設計"
-        ],
-        "description": "",
-        "details": [],
-        "link": "works.html?id=tourism-guidebook-layout"
     },
     {
         "id": "trading-product-catalog",
@@ -448,17 +470,13 @@ window.projectData = [
         "link": "works.html?id=trading-product-catalog"
     },
     {
-        "id": "uniform-product-catalog",
-        "title": "制服品牌｜商品型錄編排設計",
-        "category": "刊物編排",
+        "id": "work-36",
+        "title": "",
+        "category": "",
         "image": "",
-        "tags": [
-            "商業型錄",
-            "內頁編排",
-            "版型設計"
-        ],
+        "tags": [],
         "description": "",
         "details": [],
-        "link": "works.html?id=uniform-product-catalog"
+        "link": "works.html?id=work-36"
     }
 ];
