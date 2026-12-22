@@ -50,8 +50,11 @@ async function fetchNotionData() {
             'Notion-Version': '2022-06-28',
             'Content-Type': 'application/json'
         },
-        body: JSON.stringify({
-            sorts: [{ property: 'ID', direction: 'ascending' }]
+body: JSON.stringify({
+            sorts: [
+                { property: 'Order', direction: 'ascending' },
+                { property: 'ID', direction: 'ascending' }
+            ]
         })
     });
 
