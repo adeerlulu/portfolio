@@ -106,14 +106,14 @@ window.projectData = [
     },
     {
         "id": "ramen-social-media",
-        "title": "日式拉麵餐飲品牌｜社群行銷圖文設計",
+        "title": "日式拉麵餐飲品牌｜社群圖文設計",
         "category": "數位行銷",
         "image": "images/notion/ramen-social-media-cover.jpg",
         "tags": [
             "社群行銷圖文",
             "電商視覺"
         ],
-        "description": "",
+        "description": "克服產品照片較少的限制，結合季節活動企劃與多元視覺風格，有效豐富餐點的呈現多樣性，提升社群貼文的視覺吸睛度與品牌活躍感。",
         "details": [
             "images/notion/ramen-social-media-cover.jpg",
             "images/notion/ramen-social-media-d-1.jpg"
