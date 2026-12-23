@@ -243,43 +243,59 @@ window.projectData = [
         "link": "works.html?id=uniform-product-catalog"
     },
     {
-        "id": "coffee-roasting-event-kv",
-        "title": "全國性咖啡烘焙賽事｜活動主視覺 KV 與延伸物設計",
+        "id": "coffee-roasting-17-event-kv",
+        "title": "全國咖啡烘焙賽事｜活動主視覺 KV",
         "category": "活動視覺",
-        "image": "",
+        "image": "images/notion/coffee-roasting-17-event-kv-cover.jpg",
         "tags": [
             "活動主視覺KV",
             "海報設計"
         ],
-        "description": "",
-        "details": [],
-        "link": "works.html?id=coffee-roasting-event-kv"
+        "description": "作為首屆在地咖啡烘焙盛事的活動主視覺，以榮耀獎盃為視覺重心，周圍點綴發芽咖啡豆與花草元素，詮釋新產業興起與活力。",
+        "details": [
+            "images/notion/coffee-roasting-17-event-kv-cover.jpg",
+            "images/notion/coffee-roasting-17-event-kv-d-1.jpeg",
+            "images/notion/coffee-roasting-17-event-kv-d-2.jpg",
+            "images/notion/coffee-roasting-17-event-kv-d-3.jpg",
+            "images/notion/coffee-roasting-17-event-kv-d-4.jpg"
+        ],
+        "link": "works.html?id=coffee-roasting-17-event-kv"
     },
     {
         "id": "coffee-music-festival-kv",
         "title": "地方特色咖啡音樂節｜活動主視覺與海報設計",
         "category": "活動視覺",
-        "image": "",
+        "image": "images/notion/coffee-music-festival-kv-cover.jpg",
         "tags": [
             "活動主視覺KV",
             "海報設計"
         ],
-        "description": "",
-        "details": [],
+        "description": "以熱情洋溢的暖色系浪潮呼應「咖啡狂潮」主題；畫面結合巨大咖啡杯主體與多元市集插畫元素，傳遞戶外市集的歡樂氛圍。",
+        "details": [
+            "images/notion/coffee-music-festival-kv-cover.jpg",
+            "images/notion/coffee-music-festival-kv-d-1.jpg",
+            "images/notion/coffee-music-festival-kv-d-2.jpg"
+        ],
         "link": "works.html?id=coffee-music-festival-kv"
     },
     {
-        "id": "coffee-roasting-competition-kv",
-        "title": "全國性咖啡烘焙賽事｜賽事主視覺設計",
+        "id": "coffee-roasting-18-event-kv",
+        "title": "全國咖啡烘焙賽事｜活動主視覺 KV",
         "category": "活動視覺",
-        "image": "",
+        "image": "images/notion/coffee-roasting-18-event-kv-cover.jpg",
         "tags": [
             "活動主視覺KV",
             "海報設計"
         ],
-        "description": "",
-        "details": [],
-        "link": "works.html?id=coffee-roasting-competition-kv"
+        "description": "相較首屆的萌芽意象，隔年主視覺以插畫鋪陳烘豆操作與杯測評鑑等多元場景，進一步深化「人與技藝」的連結。",
+        "details": [
+            "images/notion/coffee-roasting-18-event-kv-cover.jpg",
+            "images/notion/coffee-roasting-18-event-kv-d-1.jpg",
+            "images/notion/coffee-roasting-18-event-kv-d-2.jpg",
+            "images/notion/coffee-roasting-18-event-kv-d-3.jpg",
+            "images/notion/coffee-roasting-18-event-kv-d-4.jpg"
+        ],
+        "link": "works.html?id=coffee-roasting-18-event-kv"
     },
     {
         "id": "ecommerce-promo-banner",
