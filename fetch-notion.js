@@ -99,3 +99,37 @@ async function fetchNotionData() {
 
         let details = [];
         if (props.Details?.type === 'files' && props.Details.files.length > 0) {
+            for (let j = 0; j < props.Details.files.length; j++) {
+                const detailPath = await downloadImage(props.Details.files[j], `${safeId}-d-${j + 1}`);
+                if (detailPath) details.push(detailPath);
+            }
+        } else {
+            const detailsRaw = getText(props.Details);
+            details = detailsRaw ? detailsRaw.split(',').map(s => s.trim()).filter(Boolean) : [];
+        }
+
+        if (image && !details.includes(image)) {
+            details.unshift(image);
+        }
+
+        projects.push({
+            id,
+            title: getTitle(props.Title),
+            category: getSelect(props.Category),
+            image,
+            tags: getMultiSelect(props.Tags),
+            description: getText(props.Description),
+            details,
+            link: `works.html?id=${id}`
+        });
+    }
+
+    const fileContent = `window.projectData = ${JSON.stringify(projects, null, 4)};\n`;
+    fs.writeFileSync('data.js', fileContent, 'utf8');
+    console.log(`Synced ${projects.length} projects and images to data.js`);
+}
+
+fetchNotionData().catch(err => {
+    console.error(err);
+    process.exit(1);
+});
