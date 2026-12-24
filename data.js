@@ -345,15 +345,5 @@ window.projectData = [
             "images/notion/semiconductor-esg-report-d-1.jpg"
         ],
         "link": "works.html?id=semiconductor-esg-report"
-    },
-    {
-        "id": "work-36",
-        "title": "",
-        "category": "",
-        "image": "",
-        "tags": [],
-        "description": "",
-        "details": [],
-        "link": "works.html?id=work-36"
     }
 ];
