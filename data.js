@@ -1,7 +1,7 @@
 window.projectData = [
     {
         "id": "skincare-promo-edm",
-        "title": "保養品電商｜ EDM 視覺設計",
+        "title": "保養品電商｜ EDM 視覺",
         "category": "數位行銷",
         "image": "images/notion/skincare-promo-edm-cover.jpg",
         "tags": [
@@ -17,12 +17,13 @@ window.projectData = [
     },
     {
         "id": "concert-event-kv",
-        "title": "藝文音樂會｜活動主視覺 KV 與海報設計",
+        "title": "音樂會視覺｜主視覺&手冊 ",
         "category": "活動視覺",
         "image": "images/notion/concert-event-kv-cover.jpg",
         "tags": [
             "活動主視覺KV",
-            "海報設計"
+            "海報設計",
+            "內頁編排"
         ],
         "description": "呼應「Born a Prodigy, Reborn in Fire」主題，以穿透黑暗的熾烈火焰定調視覺。運用明暗對比，將無形的樂音轉化為具張力的視覺動態，凝結出聲音綻放瞬間的璀璨能量。",
         "details": [
@@ -35,7 +36,7 @@ window.projectData = [
     },
     {
         "id": "tech-esg-report",
-        "title": "科技業｜ESG 永續報告書內頁編排設計",
+        "title": "科技業｜ESG 永續報告書內頁編排",
         "category": "刊物編排",
         "image": "images/notion/tech-esg-report-cover.jpg",
         "tags": [
@@ -68,7 +69,7 @@ window.projectData = [
     },
     {
         "id": "crystal-jewelry-ig",
-        "title": "水晶品牌｜IG 社群行銷圖文設計",
+        "title": "水晶品牌｜IG 社群行銷圖文",
         "category": "數位行銷",
         "image": "images/notion/crystal-jewelry-ig-cover.jpg",
         "tags": [
@@ -106,7 +107,7 @@ window.projectData = [
     },
     {
         "id": "ramen-social-media",
-        "title": "日式拉麵餐飲品牌｜社群圖文設計",
+        "title": "日式拉麵餐飲品牌｜社群圖文",
         "category": "數位行銷",
         "image": "images/notion/ramen-social-media-cover.jpg",
         "tags": [
@@ -122,7 +123,7 @@ window.projectData = [
     },
     {
         "id": "food-industry-esg-report",
-        "title": "食品製造業｜ESG 永續報告書版型設計",
+        "title": "食品製造業｜ESG 永續報告書版型",
         "category": "刊物編排",
         "image": "images/notion/food-industry-esg-report-cover.jpg",
         "tags": [
@@ -139,7 +140,7 @@ window.projectData = [
     },
     {
         "id": "biotech-oncology-catalog",
-        "title": "醫療生技產業｜藥品介紹手冊",
+        "title": "醫療生技產業｜手冊",
         "category": "刊物編排",
         "image": "images/notion/biotech-oncology-catalog-cover.jpg",
         "tags": [
@@ -157,7 +158,7 @@ window.projectData = [
     },
     {
         "id": "medical-biotech-brochure",
-        "title": "醫療生技產業｜寵物腫瘤醫療手冊",
+        "title": "醫療生技產業｜手冊",
         "category": "刊物編排",
         "image": "images/notion/medical-biotech-brochure-cover.jpg",
         "tags": [
@@ -175,7 +176,7 @@ window.projectData = [
     },
     {
         "id": "retail-esg-report",
-        "title": "電商零售業｜ESG 永續報告書內頁編排設計",
+        "title": "電商零售業｜ESG 永續報告書內頁編排",
         "category": "刊物編排",
         "image": "images/notion/retail-esg-report-cover.jpg",
         "tags": [
@@ -192,7 +193,7 @@ window.projectData = [
     },
     {
         "id": "materials-esg-report",
-        "title": "材料企業｜ESG 永續報告書內頁編排設計",
+        "title": "材料企業｜ESG 永續報告書內頁編排",
         "category": "刊物編排",
         "image": "images/notion/materials-esg-report-cover.jpg",
         "tags": [
@@ -210,7 +211,7 @@ window.projectData = [
     },
     {
         "id": "beauty-ecommerce-edm",
-        "title": "美妝保養品牌｜電商行銷 EDM 視覺設計",
+        "title": "美妝保養品牌｜電商行銷 EDM ",
         "category": "數位行銷",
         "image": "images/notion/beauty-ecommerce-edm-cover.jpg",
         "tags": [
@@ -226,7 +227,7 @@ window.projectData = [
     },
     {
         "id": "uniform-product-catalog",
-        "title": "制服訂製品牌｜折頁DM設計",
+        "title": "制服訂製品牌｜折頁DM",
         "category": "刊物編排",
         "image": "images/notion/uniform-product-catalog-cover.jpg",
         "tags": [
@@ -263,7 +264,7 @@ window.projectData = [
     },
     {
         "id": "coffee-music-festival-kv",
-        "title": "地方特色咖啡音樂節｜活動主視覺與海報設計",
+        "title": "地方特色咖啡音樂節｜活動主視覺 KV",
         "category": "活動視覺",
         "image": "images/notion/coffee-music-festival-kv-cover.jpg",
         "tags": [
@@ -299,27 +300,33 @@ window.projectData = [
     },
     {
         "id": "ecommerce-promo-banner",
-        "title": "電商促銷檔期｜廣告 Banner 視覺設計",
+        "title": "行銷廣告｜電商Banner",
         "category": "數位行銷",
-        "image": "",
+        "image": "images/notion/ecommerce-promo-banner-cover.jpg",
         "tags": [
             "社群行銷圖文",
             "電商視覺"
         ],
-        "description": "",
-        "details": [],
+        "description": "彙整多款跨產業的電商促銷廣告與 Banner 設計案例。",
+        "details": [
+            "images/notion/ecommerce-promo-banner-cover.jpg"
+        ],
         "link": "works.html?id=ecommerce-promo-banner"
     },
     {
         "id": "ramen-brand-website",
-        "title": "日式拉麵餐飲品牌｜品牌形象網站視覺設計",
+        "title": "日式拉麵餐飲品牌｜品牌形象網站",
         "category": "數位行銷",
-        "image": "",
+        "image": "images/notion/ramen-brand-website-cover.jpg",
         "tags": [
             "網頁形象規劃"
         ],
         "description": "",
-        "details": [],
+        "details": [
+            "images/notion/ramen-brand-website-cover.jpg",
+            "images/notion/ramen-brand-website-d-1.jpg",
+            "images/notion/ramen-brand-website-d-2.jpg"
+        ],
         "link": "works.html?id=ramen-brand-website"
     },
     {
