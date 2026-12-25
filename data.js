@@ -106,6 +106,23 @@ window.projectData = [
         "link": "works.html?id=tourism-guidebook-layout"
     },
     {
+        "id": "securities-esg-report",
+        "title": "證券投信業｜ESG 永續報告書內頁編排",
+        "category": "刊物編排",
+        "image": "images/notion/securities-esg-report-cover.jpg",
+        "tags": [
+            "ESG永續報告書",
+            "內頁編排"
+        ],
+        "description": "呼應證券投信業重視的信任與安全感，整體內頁編排以穩健、專業的視覺基調定調。",
+        "details": [
+            "images/notion/securities-esg-report-cover.jpg",
+            "images/notion/securities-esg-report-d-1.jpg",
+            "images/notion/securities-esg-report-d-2.jpg"
+        ],
+        "link": "works.html?id=securities-esg-report"
+    },
+    {
         "id": "ramen-social-media",
         "title": "日式拉麵餐飲品牌｜社群圖文",
         "category": "數位行銷",
@@ -427,14 +444,14 @@ window.projectData = [
     },
     {
         "id": "healthcare-esg-report",
-        "title": "證券投信業｜ESG 永續報告書內頁編排",
+        "title": "醫療院所｜ESG 永續報告書內頁編排",
         "category": "刊物編排",
         "image": "images/notion/healthcare-esg-report-cover.jpg",
         "tags": [
             "ESG永續報告書",
             "內頁編排"
         ],
-        "description": "呼應證券投信業重視的信任與安全感，整體內頁編排以穩健、專業的視覺基調定調。",
+        "description": "透過結構清晰的排版邏輯與資訊整理，提升永續報告的閱讀體驗。",
         "details": [
             "images/notion/healthcare-esg-report-cover.jpg",
             "images/notion/healthcare-esg-report-d-1.jpg",
