@@ -330,6 +330,181 @@ window.projectData = [
         "link": "works.html?id=ramen-brand-website"
     },
     {
+        "id": "b2b-brand-catalog",
+        "title": "B2B 品牌｜產品型錄編排",
+        "category": "刊物編排",
+        "image": "images/notion/b2b-brand-catalog-cover.jpg",
+        "tags": [
+            "商業型錄",
+            "內頁編排",
+            "版型設計"
+        ],
+        "description": "聚焦品牌在 CNC 刀具維修與研磨領域的精密工藝，產品型錄版面以俐落的幾何線條與銳利視覺，精準詮釋刀具的「切割感」與精準度。",
+        "details": [
+            "images/notion/b2b-brand-catalog-cover.jpg",
+            "images/notion/b2b-brand-catalog-d-1.jpg",
+            "images/notion/b2b-brand-catalog-d-2.jpg"
+        ],
+        "link": "works.html?id=b2b-brand-catalog"
+    },
+    {
+        "id": "badminton-event-poster",
+        "title": "企業運動賽事｜羽球賽宣傳海報",
+        "category": "活動視覺",
+        "image": "images/notion/badminton-event-poster-cover.jpg",
+        "tags": [
+            "活動主視覺KV",
+            "海報設計"
+        ],
+        "description": "呼應企業公益運動賽事的溫暖精神，覺將羽毛球意象與繽紛彩帶、飛揚愛心融合，增添活力感。",
+        "details": [
+            "images/notion/badminton-event-poster-cover.jpg"
+        ],
+        "link": "works.html?id=badminton-event-poster"
+    },
+    {
+        "id": "charity-campaign-poster",
+        "title": "公益宣導活動｜主題海報",
+        "category": "活動視覺",
+        "image": "images/notion/charity-campaign-poster-cover.jpg",
+        "tags": [
+            "海報設計"
+        ],
+        "description": "以溫潤的手繪水彩插畫描繪靜謐森林與佇立其中的鹿，畫面中央疊上冰冷的狙擊準星，透過強烈的「溫柔與威脅」視覺反差喚起觀者同理心。",
+        "details": [
+            "images/notion/charity-campaign-poster-cover.jpg"
+        ],
+        "link": "works.html?id=charity-campaign-poster"
+    },
+    {
+        "id": "culture-ip-easycard-kv",
+        "title": "電商平台 × 宗教文化 IP｜聯名悠遊卡設計",
+        "category": "活動視覺",
+        "image": "images/notion/culture-ip-easycard-kv-cover.jpg",
+        "tags": [
+            "電商視覺",
+            "社群行銷圖文"
+        ],
+        "description": "專為電商平台與宗教文化跨界活動打造的聯名紀念悠遊卡設計，將傳統信仰元素與電商品牌的蔬果插畫自然串聯，作為公益活動限定贈品。",
+        "details": [
+            "images/notion/culture-ip-easycard-kv-cover.jpg",
+            "images/notion/culture-ip-easycard-kv-d-1.jpg"
+        ],
+        "link": "works.html?id=culture-ip-easycard-kv"
+    },
+    {
+        "id": "fresh-food-social-media",
+        "title": "生鮮電商平台｜社群行銷圖文",
+        "category": "數位行銷",
+        "image": "images/notion/fresh-food-social-media-cover.jpg",
+        "tags": [
+            "社群行銷圖文",
+            "電商視覺"
+        ],
+        "description": "因應不同季節活動與節慶檔期規劃各式主題視覺。",
+        "details": [
+            "images/notion/fresh-food-social-media-cover.jpg",
+            "images/notion/fresh-food-social-media-d-1.jpg"
+        ],
+        "link": "works.html?id=fresh-food-social-media"
+    },
+    {
+        "id": "green-energy-esg-report",
+        "title": "綠能企業｜ESG 永續報告書版型",
+        "category": "刊物編排",
+        "image": "images/notion/green-energy-esg-report-cover.jpg",
+        "tags": [
+            "ESG永續報告書",
+            "版型設計"
+        ],
+        "description": "以企業標誌為原點延伸一致的品牌識別；運用簡潔乾淨的排版為高科技感視覺定調。",
+        "details": [
+            "images/notion/green-energy-esg-report-cover.jpg",
+            "images/notion/green-energy-esg-report-d-1.jpg",
+            "images/notion/green-energy-esg-report-d-2.jpg"
+        ],
+        "link": "works.html?id=green-energy-esg-report"
+    },
+    {
+        "id": "healthcare-esg-report",
+        "title": "證券投信業｜ESG 永續報告書內頁編排",
+        "category": "刊物編排",
+        "image": "images/notion/healthcare-esg-report-cover.jpg",
+        "tags": [
+            "ESG永續報告書",
+            "內頁編排"
+        ],
+        "description": "呼應證券投信業重視的信任與安全感，整體內頁編排以穩健、專業的視覺基調定調。",
+        "details": [
+            "images/notion/healthcare-esg-report-cover.jpg",
+            "images/notion/healthcare-esg-report-d-1.jpg",
+            "images/notion/healthcare-esg-report-d-2.jpg"
+        ],
+        "link": "works.html?id=healthcare-esg-report"
+    },
+    {
+        "id": "industrial-equipment-catalog",
+        "title": "工業設備品牌｜企業型錄編排",
+        "category": "刊物編排",
+        "image": "images/notion/industrial-equipment-catalog-cover.jpg",
+        "tags": [
+            "商業型錄",
+            "內頁編排",
+            "版型設計"
+        ],
+        "description": "以企業標準色為視覺基底，版面用俐落、具速度感的色塊作為視覺引導，打破傳統工業型錄的沉重印象。",
+        "details": [
+            "images/notion/industrial-equipment-catalog-cover.jpg",
+            "images/notion/industrial-equipment-catalog-d-1.jpg",
+            "images/notion/industrial-equipment-catalog-d-2.jpg"
+        ],
+        "link": "works.html?id=industrial-equipment-catalog"
+    },
+    {
+        "id": "manufacturing-exhibition-01",
+        "title": "製造業｜展場視覺",
+        "category": "活動視覺",
+        "image": "images/notion/manufacturing-exhibition-01-cover.jpg",
+        "tags": [
+            "展場視覺規劃"
+        ],
+        "description": "呼應車用電子專業領域，右側以斜切區塊劃分多元車用領域，並於畫面融入實體線組，簡單呈現企業核心實力。",
+        "details": [
+            "images/notion/manufacturing-exhibition-01-cover.jpg",
+            "images/notion/manufacturing-exhibition-01-d-1.jpg"
+        ],
+        "link": "works.html?id=manufacturing-exhibition-01"
+    },
+    {
+        "id": "pawnshop-social-media",
+        "title": "金融服務｜社群行銷圖文",
+        "category": "數位行銷",
+        "image": "images/notion/pawnshop-social-media-cover.jpg",
+        "tags": [
+            "社群行銷圖文"
+        ],
+        "description": "有別於傳統當舖的沉重印象，以「透明、安心」為核心展開社群視覺規劃，拉近品牌與大眾的距離。",
+        "details": [
+            "images/notion/pawnshop-social-media-cover.jpg",
+            "images/notion/pawnshop-social-media-d-1.jpg"
+        ],
+        "link": "works.html?id=pawnshop-social-media"
+    },
+    {
+        "id": "prevention-seminar-poster",
+        "title": "防治講座｜活動宣傳海報",
+        "category": "活動視覺",
+        "image": "images/notion/prevention-seminar-poster-cover.jpg",
+        "tags": [
+            "海報設計"
+        ],
+        "description": "",
+        "details": [
+            "images/notion/prevention-seminar-poster-cover.jpg"
+        ],
+        "link": "works.html?id=prevention-seminar-poster"
+    },
+    {
         "id": "semiconductor-esg-report",
         "title": "半導體企業｜ESG 永續報告書內頁編排",
         "category": "刊物編排",
@@ -339,11 +514,25 @@ window.projectData = [
             "內頁編排",
             "版型設計"
         ],
-        "description": "",
+        "description": "緊扣半導體企業的精密與前瞻特質，以晶圓點陣鋪陳科技氛圍，並藉由螢幕投影般的透疊效果，串聯起企業永續願景與各章節畫面。",
         "details": [
             "images/notion/semiconductor-esg-report-cover.jpg",
             "images/notion/semiconductor-esg-report-d-1.jpg"
         ],
         "link": "works.html?id=semiconductor-esg-report"
+    },
+    {
+        "id": "telecom-corporate-website",
+        "title": "電信科技｜企業官網版型",
+        "category": "數位行銷",
+        "image": "images/notion/telecom-corporate-website-cover.jpg",
+        "tags": [
+            "網頁形象規劃"
+        ],
+        "description": "沉穩的視覺展現專業集團形象，並透過明確的資訊架構與現代感網頁排版，提升企業品牌高度與網站瀏覽體驗。",
+        "details": [
+            "images/notion/telecom-corporate-website-cover.jpg"
+        ],
+        "link": "works.html?id=telecom-corporate-website"
     }
 ];
