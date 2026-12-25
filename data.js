@@ -321,7 +321,7 @@ window.projectData = [
         "tags": [
             "網頁形象規劃"
         ],
-        "description": "",
+        "description": "以老店的懷舊質感為基底，在各區塊間靈活穿插類浮世繪插畫語彙，增添視覺張力與故事感。",
         "details": [
             "images/notion/ramen-brand-website-cover.jpg",
             "images/notion/ramen-brand-website-d-1.jpg",
@@ -331,7 +331,7 @@ window.projectData = [
     },
     {
         "id": "semiconductor-esg-report",
-        "title": "半導體企業｜ESG 永續報告書內頁編排設計",
+        "title": "半導體企業｜ESG 永續報告書內頁編排",
         "category": "刊物編排",
         "image": "images/notion/semiconductor-esg-report-cover.jpg",
         "tags": [
